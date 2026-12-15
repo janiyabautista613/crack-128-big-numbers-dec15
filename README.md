@@ -1,11 +1,11 @@
 # Crack 128 Big Numbers: Fastest Python Factorer
 
-![Python 3.13](https://img.shields.io/badge/Python-3.13-blue)
-![License: MIT](https://img.shields.io/badge/License-MIT-green)
-![make.fun](https://img.shields.io/badge/make.fun-bounty-orange)
+[![make.fun · u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![rank](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/janiyabautista613/crack-128-big-numbers-dec15/rank.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![reward](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/janiyabautista613/crack-128-big-numbers-dec15/reward.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
 
 Entry for the make.fun bounty
-[u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb](https://make.fun/c/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb):
+[u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb):
 factor up to 128 integers, each between 2 and 2^62 - 1, into primes in
 non-decreasing order, fastest pure-Python program wins.
 
